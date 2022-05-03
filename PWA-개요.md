@@ -1,5 +1,3 @@
-# PWA 개요
-
 ## 1.1 Progressive Web Apps란 무엇인가?
 
 ### 1.1.1 정의
